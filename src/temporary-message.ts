@@ -18,6 +18,7 @@ export function createTemporaryMessage(
 
   return {
     show(error) {
+      cancelTimer();
       publish(error instanceof Error ? error.message : 'Неизвестная ошибка');
       timer = setTimeout(() => {
         timer = undefined;

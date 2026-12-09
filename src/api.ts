@@ -1,7 +1,6 @@
 import { Book } from './task1-types';
 
-//export const API_URL = 'https://6afd8a922a9c141d36b8a7a2.mockapi.io/api/v1/book';
-export const API_URL = 'https://6afc6be5892984c4494b9261.mockapi.io/api/books';
+export const API_URL = 'https://6afd86772a9c141d36b8a162.mockapi.io/api/books';
 export interface BookDTO {
   id: string;
   title: string;
